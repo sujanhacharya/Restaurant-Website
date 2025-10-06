@@ -1,0 +1,52 @@
+.nav-bar {
+  border: 2px,solid,black;
+  background-color: black;
+}
+.lists {
+  color: white;
+  display: flex;
+  gap: 200px;
+  list-style: none;
+
+}
+.para {
+  padding: 100px;
+  text-align: center;
+}
+.header {
+  text-align: center;
+}
+.Card {
+  display: flex;
+  gap: 200px;
+ 
+}
+
+.card-1 {
+  border: 2px solid black;
+ 
+}
+.card-2 {
+  width: 350px;
+  border: 2px solid black;
+ 
+}
+.card-3 {
+  border: 2px solid black;
+}
+
+.menu-card {
+  justify-self: center;
+}
+.footer{
+  border: 2px solid black;
+  background-color: black;
+  text-align: center;
+}
+
+.footer-para{
+  color: white;
+}
+.lists :hover{
+  background-color: aqua;
+}
